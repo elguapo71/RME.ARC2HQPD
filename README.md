@@ -63,7 +63,7 @@ macro button.
 | SDM Modulator | No |
 | Pipeline Matrix Profile | No |
 
-Starting with V6.1, macros are executed on-the-fly unless
+Current version, macros are executed on-the-fly unless
 a transition between PCM and SDM output modes is required.
 
 > [!NOTE]
