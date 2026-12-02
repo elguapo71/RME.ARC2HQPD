@@ -1,0 +1,15 @@
+[Unit]
+Description=RME ARC USB HQPlayer MIDI controller
+After=sound.target
+
+[Service]
+Type=simple
+User=jj
+SupplementaryGroups=audio
+Environment=LC_ALL=C.UTF-8
+ExecStart=/usr/local/bin/arc-hqpd /etc/arc-hqpd.json
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

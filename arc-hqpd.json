@@ -1,0 +1,47 @@
+{
+    "host": "localhost",
+    "port": 4321,
+    "resume_playback": false,
+    "macros": {
+        "1": {
+            "input": "DANTE 48KHz",
+            "filter_1x": "poly-sinc-aclean-xtr",
+            "filter_nx": "poly-sinc-aclean-xtr",
+            "matrix": "9.1.4 SMAART PEQ WITH XO",
+            "mode": "PCM",
+            "rate": 352800,
+            "shaper": "TPDF"
+        },
+        "2": {
+            "input": "DANTE 48KHz",
+            "filter_1x": "poly-sinc-aclean-gauss",
+            "filter_nx": "poly-sinc-aclean-gauss",
+            "matrix": "9.1.4 SMAART PEQ WITH XO",
+            "mode": "PCM",
+            "rate": 352800,
+            "shaper": "TPDF"
+        },
+        "3": {
+            "input": "DANTE 48KHz",
+            "filter_1x": "poly-sinc-aclean-xtr",
+            "filter_nx": "poly-sinc-aclean-xtr",
+            "matrix": "9.1.4 SMAART PEQ WITH XO",
+            "mode": "SDM",
+            "rate": 11289600,
+            "shaper": "ASDM5EC-fast"},
+        "4": {
+            "input": "DANTE 48KHz",
+            "filter_1x": "poly-sinc-aclean-gauss",
+            "filter_nx": "poly-sinc-aclean-gauss",
+            "matrix": "9.1.4 SMAART PEQ WITH XO",
+            "mode": "SDM",
+            "rate": 11289600,
+            "shaper": "ASDM5EC-fast"}
+    },
+    "volume_presets_db": {
+        "preset_1": -45.0,
+        "preset_2": -30.0,
+        "preset_3": -15.0,
+        "preset_4": -6.0
+    }
+}
