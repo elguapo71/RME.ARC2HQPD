@@ -1,4 +1,4 @@
-Build Command:\
+Build Command:
 
 make clean\
 qmake6 "CONFIG+=c++20"\
